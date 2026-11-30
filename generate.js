@@ -1,6 +1,6 @@
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Gunakan metode POST.' });
-  const key = process.env.GEMINI_API_KEY;
+  const key = process.env.AQ.Ab8RN6JO-rttVvfvUrvM6SB4Z4hY4WiVZHSokkfv0ooEu5SKgQ;
   if (!key) return res.status(500).json({ error: 'GEMINI_API_KEY belum diatur di Vercel.' });
   const need = process.env.ACCESS_CODE;
   if (need && req.headers['x-access-code'] !== need)
